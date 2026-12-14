@@ -5,4 +5,4 @@ class Solution(object):
         for i in range(1, len(s), 2):
             s[i] = chr(ord(s[i - 1]) + int(s[i]))
 
-        return "".join(s)sssssss
+        return "".join(s) 
